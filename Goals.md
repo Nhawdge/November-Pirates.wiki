@@ -3,6 +3,8 @@
 * [ ] ships target each other 
 * [ ] can destroy each other 
 * [ ] you can get resources from wrecks.
+  * Crew - Add to crew
+  * Wooden planks - Restore hull
 
 
 # Stretch goals
