@@ -11,3 +11,5 @@
 * [ ] Collecting crew to press-gang into service.
 * [ ] Boat hitting shallow water and slowing down from the drag
 * [ ] Wind filling the sails when aligned correctly
+* [ ] Ship travelling on water
+* [ ] Pickup/reduce speed - sound of sails unfurling
