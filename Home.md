@@ -2,8 +2,9 @@ Welcome to the November-Pirates wiki!
 
 # Table of Contents
 
+1. [[Game Design Stuff]]
 1. [[Goals]]
-2. [[Audio]]
+1. [[Audio]]
 
 ## Old
 
