@@ -13,9 +13,9 @@
   * [ ] Needs damage calculation figured out
 * [ ] Wind Changing
   * [X] Basic system in place
-* [ ] Missed shots
-  * [ ] Needs cannon balls to despawn
-* [ ] Crew Falling overboard
+* [X] Missed shots
+  * [X] Needs cannon balls to despawn
+* [X] Crew Falling overboard
 * [ ] Ship debris
 * [ ] Ship sinking
 * [ ] Collecting Debris for repairs
